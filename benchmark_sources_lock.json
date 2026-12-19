@@ -1,0 +1,32 @@
+[
+  {
+    "year": "2014",
+    "url": "https://raw.githubusercontent.com/P-N-Suganthan/CEC2014/master/cec14-c-code.zip",
+    "sha256": "1a210560398ca7a50be6adf1e5e90602222519ef23b6e31aba8847e109761876",
+    "bytes": 2803145
+  },
+  {
+    "year": "2017",
+    "url": "https://raw.githubusercontent.com/P-N-Suganthan/CEC2017-BoundContrained/master/CEC17_fast_pow-C%2B%2B.zip",
+    "sha256": "51e7f55dc5cddf263ec128771dee1db6a2d0e2816b3d650160eb51960f269a1e",
+    "bytes": 3691196
+  },
+  {
+    "year": "2019",
+    "url": "https://raw.githubusercontent.com/P-N-Suganthan/CEC2019/master/C%20version.zip",
+    "sha256": "60a112056d2dccb52522862562f9ffc430a1088971b3b4b297bf6e93416f274c",
+    "bytes": 29943
+  },
+  {
+    "year": "2020",
+    "url": "https://raw.githubusercontent.com/P-N-Suganthan/2020-Bound-Constrained-Opt-Benchmark/master/Software.zip",
+    "sha256": "08e4a8eb9dd63efa1d0750397157756240739249203fa4df701c3738ec80b0b2",
+    "bytes": 2925037
+  },
+  {
+    "year": "2022",
+    "url": "https://raw.githubusercontent.com/P-N-Suganthan/2022-SO-BO/main/CEC2022.zip",
+    "sha256": "dd46b9efcfe79253c1dc0cb0f09c7f0ed0e24d5eb235ee14ca09be29f7def626",
+    "bytes": 450708
+  }
+]

@@ -1,0 +1,29 @@
+# Local runtimes and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Native third-party downloads / generated adapters
+benchmarks/
+*.so
+*.dll
+*.dylib
+# Independently recomputed data and generated manuscript exports
+independently_recomputed_original/
+reproduction_work/
+outputs/
+TDDS_Section_4_Revised*.docx
+TDDS_Section_4_Revised*.html
+*.zip
+# Archived results/ and report/ are intentionally tracked.

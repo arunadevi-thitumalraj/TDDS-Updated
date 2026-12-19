@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the software release and the accompanying manuscript when its bibliographic record becomes available."
+title: "Thanjavur Dancing Doll–Inspired Search with Adaptive Damping and Coupled Oscillations (TDDS-R)"
+type: software
+version: "1.0.0"
+authors:
+  - given-names: Arunadevi
+    family-names: Thirumalraj
+    orcid: "https://orcid.org/0009-0003-5396-6810"
+  - given-names: J.
+    family-names: Karthika
+  - given-names: N.
+    family-names: Deepika
+  - given-names: S.
+    family-names: Pothumani
+  - given-names: Manju C.
+    family-names: Nair
+  - given-names: R.
+    family-names: Velvizhi
+keywords:
+  - metaheuristic optimization
+  - derivative-free optimization
+  - adaptive damping
+  - graph coupling
+  - CEC benchmarks
+  - reproducibility
+abstract: "Source code and recorded evaluation artifacts for TDDS-R, an oscillator-inspired derivative-free optimization method with search-state feedback, adaptive implicit integration, graph interaction and selective recovery. The release includes benchmark-comparison evidence, ablation, sensitivity, profiling and statistical analysis."

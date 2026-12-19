@@ -1,0 +1,4 @@
+# Preserve shipped data and checksums across platforms.
+* -text
+*.png binary
+*.npz binary
